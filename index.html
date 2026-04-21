@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa de Nombres</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Programa de Nombres</h1>
+
+        <input type="text" id="nombreInput" placeholder="Ingrese un nombre">
+
+        <div class="botones">
+            <button class="btn-agregar" onclick="mostrarNombre()">Agregar</button>
+            <button class="btn-buscar" onclick="buscarNombre()">Buscar</button>
+            <button class="btn-eliminar" onclick="eliminarNombre()">Eliminar</button>
+        </div>
+
+        <p id="mensajeEstado"></p>
+
+        <div class="lista-box">
+            <h3>Lista de nombres</h3>
+            <p id="listaNombres"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
